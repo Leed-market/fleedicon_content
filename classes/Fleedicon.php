@@ -97,11 +97,11 @@ class Fleedicon {
         }
     }
 
-    public function removeFavicon( $path = false ) {
-        if( ! $path ) {
-            $path = $this->getExistingFavicon();
+    public function removeFavicon() {
+        $path = $this->getExistingFavicon();
+        if(!$path) {
+            return false;
         }
-
         self::deleteFavicon( $path );
     }
 
