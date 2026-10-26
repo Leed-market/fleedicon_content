@@ -157,6 +157,7 @@ class Fleedicon {
 
     protected function getFaviconFromUrl($url) {
         // Helped by: https://github.com/gokercebeci/geticon/blob/master/class.geticon.php
+        $logs = [];
         $logs[] = 'in: ' . $url;
 
         $user_agent = $this->getUserAgent();
