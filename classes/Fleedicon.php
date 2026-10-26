@@ -137,7 +137,7 @@ class Fleedicon {
         self::removeFile($plugin_path . self::CHECK_DATE_FILE);
     }
 
-    protected function createErrorsFile($plugin_path) {
+    protected static function createErrorsFile($plugin_path) {
         $errors_file = $plugin_path . self::NO_FAVICON_LOG_FILE;
         self::removeFile($errors_file);
         self::createFileIfNotExists($errors_file);
