@@ -1,4 +1,5 @@
-favicons/
+favicons/*
 !favicons/default.png
+!favicons/.htaccess
 logs/
 !logs/.gitkeep
